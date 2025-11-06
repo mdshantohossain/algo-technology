@@ -19,6 +19,7 @@ class DatabaseSeeder extends Seeder
            ProjectSeeder::class,
            ServiceSeeder::class,
            TechnologySeeder::class,
+            BlogSeeder::class,
         ]);
 
         User::firstOrCreate(
