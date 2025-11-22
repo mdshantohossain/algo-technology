@@ -12,7 +12,7 @@ const _geistMono = Geist_Mono({ subsets: ["latin"] })
 const _varelaRound = Varela_Round({ weight: "400", subsets: ["latin"] })
 
 export const metadata: Metadata = {
-  title: "Algo Technology",
+  title: "Company Title",
   description: "This is our app description",
 }
 
